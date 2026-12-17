@@ -1,0 +1,15 @@
+# основа (недели 4–6, 9, 12)
+torch>=2.0
+numpy
+natasha              # содержит предобученные векторы Navec (неделя 5)
+navec
+pymorphy3            # лемматизация (неделя 5)
+pymorphy3-dicts-ru
+pypdf                # чтение PDF (неделя 9)
+python-docx          # чтение DOCX (неделя 9)
+# трансформеры (недели 8, 10, 11)
+transformers>=4.40
+sentencepiece        # токенизатор T5 (неделя 11)
+datasets             # только для обучения на SberQuAD
+# веб-интерфейс (неделя 14)
+gradio>=4.0

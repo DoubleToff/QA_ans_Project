@@ -1,0 +1,41 @@
+[
+ {
+  "stage": "SberQuAD",
+  "epoch": 1,
+  "loss": 2.0039
+ },
+ {
+  "stage": "SberQuAD",
+  "epoch": 2,
+  "loss": 1.2404
+ },
+ {
+  "stage": "after_sberquad",
+  "dev_EM": 65.93406593406593,
+  "dev_F1": 78.32087326592821
+ },
+ {
+  "stage": "датасет v3",
+  "epoch": 1,
+  "loss": 0.5009,
+  "dev_EM": 84.62,
+  "dev_F1": 90.48,
+  "saved": true
+ },
+ {
+  "stage": "датасет v3",
+  "epoch": 2,
+  "loss": 0.1656,
+  "dev_EM": 86.81,
+  "dev_F1": 91.87,
+  "saved": true
+ },
+ {
+  "stage": "датасет v3",
+  "epoch": 3,
+  "loss": 0.0655,
+  "dev_EM": 85.71,
+  "dev_F1": 90.77,
+  "saved": false
+ }
+]

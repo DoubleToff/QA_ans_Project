@@ -1,0 +1,26 @@
+[
+ {
+  "stage": "датасет v3_aug",
+  "epoch": 1,
+  "loss": 0.6064,
+  "dev_EM": 81.32,
+  "dev_F1": 88.34,
+  "saved": true
+ },
+ {
+  "stage": "датасет v3_aug",
+  "epoch": 2,
+  "loss": 0.1675,
+  "dev_EM": 85.71,
+  "dev_F1": 92.43,
+  "saved": true
+ },
+ {
+  "stage": "датасет v3_aug",
+  "epoch": 3,
+  "loss": 0.0722,
+  "dev_EM": 81.32,
+  "dev_F1": 88.93,
+  "saved": false
+ }
+]
